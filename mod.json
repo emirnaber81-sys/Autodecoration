@@ -6,7 +6,7 @@
         "mac": "*"
     },
     "version": "v1.0.0",
-    "id": "yourname.auto-decoration",
+    "id": "Emosiot.auto-decoration",
     "name": "Auto Decoration",
     "developer": "Emir31811w",
     "description": "AI-assisted level decoration: analyses your blocks and spikes and decorates them from a text prompt.",
